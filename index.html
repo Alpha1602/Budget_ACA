@@ -156,17 +156,6 @@
     </div>
   </div>
 
-  <!-- ─── TABLA CLIENTE × TRIMESTRE ─── -->
-  <div class="card" style="margin-bottom:14px">
-    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:8px">
-      <div class="card-title" style="margin:0">🏪 Venta por Cliente × Trimestre</div>
-      <div style="display:flex;gap:4px" id="cqMetricBtns">
-        <button class="toggle-btn active" onclick="setCQMetric('val')">Valor MXN</button>
-        <button class="toggle-btn"        onclick="setCQMetric('pcs')">Piezas</button>
-      </div>
-    </div>
-    <div id="clientQTable" style="overflow-x:auto"></div>
-  </div>
 
   <div class="card">
     <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;gap:8px">
@@ -234,41 +223,6 @@
     </table>
   </div>
 
-  <!-- ─────────── DASHBOARD BY QUARTER (inline) ─────────── -->
-  <div style="margin-top:28px;border-top:2px solid var(--border);padding-top:20px">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-      <div style="font-size:15px;font-weight:700;color:var(--text)">📊 Dashboard by Quarter</div>
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-        <div style="display:flex;gap:4px" id="attqMetricBtns">
-          <button class="toggle-btn active" onclick="setAttQMetric('val',this)">Valor MXN</button>
-          <button class="toggle-btn"        onclick="setAttQMetric('pcs',this)">Piezas</button>
-        </div>
-        <div style="display:flex;gap:4px">
-          <button class="toggle-btn active" onclick="setAttQView('grouped',this)">Agrupado</button>
-          <button class="toggle-btn"        onclick="setAttQView('stacked',this)">Apilado</button>
-          <button class="toggle-btn"        onclick="setAttQView('yoy',this)">YoY %</button>
-        </div>
-      </div>
-    </div>
-    <div id="attqKpis" class="kpi-grid" style="padding:0 0 14px"></div>
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-title" id="attqChartTitle">Valor por Trimestre — 2026</div>
-        <div style="height:360px;position:relative"><canvas id="attqChartMain"></canvas></div>
-      </div>
-      <div class="card">
-        <div class="card-title">Crecimiento YoY — 2025 vs 2026</div>
-        <div style="height:360px;position:relative"><canvas id="attqChartYoY"></canvas></div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:10px">
-      <div class="table-wrap">
-        <table id="attqTable" class="xl" style="width:100%;border-collapse:collapse">
-          <thead></thead><tbody></tbody>
-        </table>
-      </div>
-    </div>
-  </div>
 </div><!-- /section-attainment -->
 
 <!-- ─── TAB 2: BRAND ─── -->
@@ -331,41 +285,6 @@
     </div>
   </div>
 
-  <!-- ─────────── DASHBOARD BY QUARTER (inline) ─────────── -->
-  <div style="margin-top:28px;border-top:2px solid var(--border);padding-top:20px">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-      <div style="font-size:15px;font-weight:700;color:var(--text)">📊 Dashboard by Quarter</div>
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-        <div style="display:flex;gap:4px" id="bqMetricBtns">
-          <button class="toggle-btn active" onclick="setBQMetric('val',this)">Valor MXN</button>
-          <button class="toggle-btn"        onclick="setBQMetric('pcs',this)">Piezas</button>
-        </div>
-        <div style="display:flex;gap:4px">
-          <button class="toggle-btn active" onclick="setBQView('grouped',this)">Agrupado</button>
-          <button class="toggle-btn"        onclick="setBQView('stacked',this)">Apilado</button>
-          <button class="toggle-btn"        onclick="setBQView('yoy',this)">YoY %</button>
-        </div>
-      </div>
-    </div>
-    <div id="bqKpis" class="kpi-grid" style="padding:0 0 14px"></div>
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-title" id="bqChartTitle">Valor por Trimestre — 2026</div>
-        <div style="height:360px;position:relative"><canvas id="bqChartMain"></canvas></div>
-      </div>
-      <div class="card">
-        <div class="card-title">Crecimiento YoY — 2025 vs 2026</div>
-        <div style="height:360px;position:relative"><canvas id="bqChartYoY"></canvas></div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:10px">
-      <div class="table-wrap">
-        <table id="bqTable" style="width:100%;border-collapse:collapse;font-size:11.5px">
-          <thead></thead><tbody></tbody>
-        </table>
-      </div>
-    </div>
-  </div>
 </div><!-- /section-marca -->
 
 <!-- ─── TAB 3: RETAIL ─── -->
