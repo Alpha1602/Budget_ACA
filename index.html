@@ -980,8 +980,8 @@ function renderAnualTable(){
   };
 
   // Etiqueta de columna: "Actual" para meses facturados (Ene-Ago), "FCST" para proyectados
-  const colLabel = (i) => i < 9 ? 'Actual' : 'FCST';
-  const colColor = (i) => i < 9 ? '#0d9488' : '#3b82f6';
+  const colLabel = (i) => i < 11 ? 'Actual' : 'FCST';
+  const colColor = (i) => i < 11 ? '#0d9488' : '#3b82f6';
 
   // STICKY label style for first column
   const stickyTh = `position:sticky;left:0;z-index:3;background:var(--surface,#fff);white-space:nowrap`;
